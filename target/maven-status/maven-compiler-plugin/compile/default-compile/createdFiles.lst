@@ -1,0 +1,4 @@
+com\aivoix\procurement\entity\Role.class
+com\aivoix\procurement\ProcurementSaasApplication.class
+com\aivoix\procurement\entity\Tenant.class
+com\aivoix\procurement\entity\User.class
